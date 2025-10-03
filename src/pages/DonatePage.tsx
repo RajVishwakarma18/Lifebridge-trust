@@ -48,7 +48,7 @@ export function DonatePage() {
         <div className="text-center mb-12">
           <Heart className="h-16 w-16 text-green-600 dark:text-green-400 mx-auto mb-4 fill-current" />
           <h1 className="text-4xl font-bold text-gray-900 dark:text-white mb-4">
-            Make a Donation
+            Make a Donation pay us at +91 74968 86537
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
             Your generosity helps us continue our mission of serving those in need. Every contribution makes a difference.

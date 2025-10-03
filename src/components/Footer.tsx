@@ -67,15 +67,15 @@ export function Footer() {
             <ul className="space-y-3">
               <li className="flex items-start gap-2">
                 <MapPin className="h-5 w-5 text-green-500 flex-shrink-0 mt-0.5" />
-                <span className="text-sm">123 Charity Lane, Mumbai, Maharashtra 400001</span>
+                <span className="text-sm">NFL Township Vikas Nagar Panipat Haryana 132103</span>
               </li>
               <li className="flex items-center gap-2">
                 <Phone className="h-5 w-5 text-green-500 flex-shrink-0" />
-                <span className="text-sm">+91 98765 43210</span>
+                <span className="text-sm">+91 82793137683 && +91 74968 86537</span>
               </li>
               <li className="flex items-center gap-2">
                 <Mail className="h-5 w-5 text-green-500 flex-shrink-0" />
-                <span className="text-sm">contact@lifebridgetrust.org</span>
+                <span className="text-sm">mail.rajvishwakarma@gmail.com</span>
               </li>
             </ul>
           </div>
@@ -83,6 +83,7 @@ export function Footer() {
 
         <div className="border-t border-gray-800 mt-8 pt-8 text-center text-sm text-gray-400">
           <p>&copy; 2025 Life Bridge Trust. All rights reserved.</p>
+          <p>Founded By Manit jain and Raj Vishwakarma</p>
         </div>
       </div>
     </footer>

@@ -26,6 +26,7 @@ export function ContactPage() {
           </h1>
           <p className="text-lg text-gray-600 dark:text-gray-400 max-w-2xl mx-auto">
             Have questions or want to get involved? We'd love to hear from you.
+            mail us at mail.rajvishwakarma@gmail.com
           </p>
         </div>
 
@@ -132,8 +133,8 @@ export function ContactPage() {
                   <div>
                     <p className="font-medium text-gray-900 dark:text-white mb-1">Address</p>
                     <p className="text-sm text-gray-600 dark:text-gray-400">
-                      123 Charity Lane<br />
-                      Mumbai, Maharashtra 400001<br />
+                      NFL Township<br />
+                      Panipat, Haryana 132103<br />
                       India
                     </p>
                   </div>
@@ -146,7 +147,7 @@ export function ContactPage() {
                   <div>
                     <p className="font-medium text-gray-900 dark:text-white mb-1">Phone</p>
                     <p className="text-sm text-gray-600 dark:text-gray-400">
-                      +91 98765 43210
+                      +91 8279313682 && +91 74968 86537
                     </p>
                   </div>
                 </div>
@@ -158,7 +159,7 @@ export function ContactPage() {
                   <div>
                     <p className="font-medium text-gray-900 dark:text-white mb-1">Email</p>
                     <p className="text-sm text-gray-600 dark:text-gray-400">
-                      contact@lifebridgetrust.org
+                      mail.rajvishwakarma@gmail.com
                     </p>
                   </div>
                 </div>
